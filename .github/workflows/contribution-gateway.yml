@@ -31,6 +31,6 @@ jobs:
   gate:
     runs-on: ubuntu-latest
     steps:
-      - uses: ifurs/contribution-gateway@5ecbb3f706c8fc961a5ec94cf3cebf33f9e1295f  # v0.3.1
+      - uses: ifurs/contribution-gateway@6008d8148840a427070209db977eb50bf5fdca4d  # v0.3.2
         with:
           pull-request: ${{ inputs.pr }}
